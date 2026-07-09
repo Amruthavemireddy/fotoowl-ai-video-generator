@@ -1,0 +1,781 @@
+{
+    "user_prompt": "Create a cinematic wedding reel with emotional captions",
+    "image_folder": "data/images",
+    "video_intent": {
+        "pacing": "medium",
+        "visual_style": "cinematic",
+        "caption_tone": "emotional",
+        "transition_preference": "fade"
+    },
+    "image_analysis": [
+        {
+            "image": "AHD_6008.jpg",
+            "analysis": {
+                "people": "Unknown",
+                "event": "Wedding",
+                "emotion": "Happy",
+                "important_objects": [
+                    "Bride",
+                    "Groom"
+                ],
+                "selected": true
+            }
+        },
+        {
+            "image": "AHD_6020.jpg",
+            "analysis": {
+                "people": "Unknown",
+                "event": "Wedding",
+                "emotion": "Happy",
+                "important_objects": [
+                    "Bride",
+                    "Groom"
+                ],
+                "selected": true
+            }
+        },
+        {
+            "image": "AHD_6024.jpg",
+            "analysis": {
+                "people": "Unknown",
+                "event": "Wedding",
+                "emotion": "Happy",
+                "important_objects": [
+                    "Bride",
+                    "Groom"
+                ],
+                "selected": true
+            }
+        },
+        {
+            "image": "AHD_6052.jpg",
+            "analysis": {
+                "people": "Unknown",
+                "event": "Wedding",
+                "emotion": "Happy",
+                "important_objects": [
+                    "Bride",
+                    "Groom"
+                ],
+                "selected": true
+            }
+        },
+        {
+            "image": "AHD_6065.jpg",
+            "analysis": {
+                "people": "Unknown",
+                "event": "Wedding",
+                "emotion": "Happy",
+                "important_objects": [
+                    "Bride",
+                    "Groom"
+                ],
+                "selected": true
+            }
+        },
+        {
+            "image": "AHD_6076.jpg",
+            "analysis": {
+                "people": "Unknown",
+                "event": "Wedding",
+                "emotion": "Happy",
+                "important_objects": [
+                    "Bride",
+                    "Groom"
+                ],
+                "selected": true
+            }
+        },
+        {
+            "image": "AHD_6106.jpg",
+            "analysis": {
+                "people": "Unknown",
+                "event": "Wedding",
+                "emotion": "Happy",
+                "important_objects": [
+                    "Bride",
+                    "Groom"
+                ],
+                "selected": true
+            }
+        },
+        {
+            "image": "AHD_6142.jpg",
+            "analysis": {
+                "people": "Unknown",
+                "event": "Wedding",
+                "emotion": "Happy",
+                "important_objects": [
+                    "Bride",
+                    "Groom"
+                ],
+                "selected": true
+            }
+        },
+        {
+            "image": "AHD_6148.jpg",
+            "analysis": {
+                "people": "Unknown",
+                "event": "Wedding",
+                "emotion": "Happy",
+                "important_objects": [
+                    "Bride",
+                    "Groom"
+                ],
+                "selected": true
+            }
+        },
+        {
+            "image": "AHD_6157.jpg",
+            "analysis": {
+                "people": "Unknown",
+                "event": "Wedding",
+                "emotion": "Happy",
+                "important_objects": [
+                    "Bride",
+                    "Groom"
+                ],
+                "selected": true
+            }
+        },
+        {
+            "image": "AHD_6160.jpg",
+            "analysis": {
+                "people": "Unknown",
+                "event": "Wedding",
+                "emotion": "Happy",
+                "important_objects": [
+                    "Bride",
+                    "Groom"
+                ],
+                "selected": true
+            }
+        },
+        {
+            "image": "AHD_6163.jpg",
+            "analysis": {
+                "people": "Unknown",
+                "event": "Wedding",
+                "emotion": "Happy",
+                "important_objects": [
+                    "Bride",
+                    "Groom"
+                ],
+                "selected": true
+            }
+        },
+        {
+            "image": "AHD_6184.jpg",
+            "analysis": {
+                "people": "Unknown",
+                "event": "Wedding",
+                "emotion": "Happy",
+                "important_objects": [
+                    "Bride",
+                    "Groom"
+                ],
+                "selected": true
+            }
+        },
+        {
+            "image": "AHD_6189.jpg",
+            "analysis": {
+                "people": "Unknown",
+                "event": "Wedding",
+                "emotion": "Happy",
+                "important_objects": [
+                    "Bride",
+                    "Groom"
+                ],
+                "selected": true
+            }
+        },
+        {
+            "image": "AHD_6202.jpg",
+            "analysis": {
+                "people": "Unknown",
+                "event": "Wedding",
+                "emotion": "Happy",
+                "important_objects": [
+                    "Bride",
+                    "Groom"
+                ],
+                "selected": true
+            }
+        },
+        {
+            "image": "DSC_4474.jpg",
+            "analysis": {
+                "people": "Unknown",
+                "event": "Wedding",
+                "emotion": "Happy",
+                "important_objects": [
+                    "Bride",
+                    "Groom"
+                ],
+                "selected": true
+            }
+        },
+        {
+            "image": "DSC_4491.jpg",
+            "analysis": {
+                "people": "Unknown",
+                "event": "Wedding",
+                "emotion": "Happy",
+                "important_objects": [
+                    "Bride",
+                    "Groom"
+                ],
+                "selected": true
+            }
+        },
+        {
+            "image": "DSC_4496.jpg",
+            "analysis": {
+                "people": "Unknown",
+                "event": "Wedding",
+                "emotion": "Happy",
+                "important_objects": [
+                    "Bride",
+                    "Groom"
+                ],
+                "selected": true
+            }
+        },
+        {
+            "image": "DSC_4509.jpg",
+            "analysis": {
+                "people": "Unknown",
+                "event": "Wedding",
+                "emotion": "Happy",
+                "important_objects": [
+                    "Bride",
+                    "Groom"
+                ],
+                "selected": true
+            }
+        },
+        {
+            "image": "DSC_4560.jpg",
+            "analysis": {
+                "people": "Unknown",
+                "event": "Wedding",
+                "emotion": "Happy",
+                "important_objects": [
+                    "Bride",
+                    "Groom"
+                ],
+                "selected": true
+            }
+        },
+        {
+            "image": "DSC_4830.jpg",
+            "analysis": {
+                "people": "Unknown",
+                "event": "Wedding",
+                "emotion": "Happy",
+                "important_objects": [
+                    "Bride",
+                    "Groom"
+                ],
+                "selected": true
+            }
+        },
+        {
+            "image": "DSC_4833.jpg",
+            "analysis": {
+                "people": "Unknown",
+                "event": "Wedding",
+                "emotion": "Happy",
+                "important_objects": [
+                    "Bride",
+                    "Groom"
+                ],
+                "selected": true
+            }
+        },
+        {
+            "image": "DSC_4848.jpg",
+            "analysis": {
+                "people": "Unknown",
+                "event": "Wedding",
+                "emotion": "Happy",
+                "important_objects": [
+                    "Bride",
+                    "Groom"
+                ],
+                "selected": true
+            }
+        },
+        {
+            "image": "DSC_4851.jpg",
+            "analysis": {
+                "people": "Unknown",
+                "event": "Wedding",
+                "emotion": "Happy",
+                "important_objects": [
+                    "Bride",
+                    "Groom"
+                ],
+                "selected": true
+            }
+        },
+        {
+            "image": "DSC_4859.jpg",
+            "analysis": {
+                "people": "Unknown",
+                "event": "Wedding",
+                "emotion": "Happy",
+                "important_objects": [
+                    "Bride",
+                    "Groom"
+                ],
+                "selected": true
+            }
+        },
+        {
+            "image": "DSC_4988.jpg",
+            "analysis": {
+                "people": "Unknown",
+                "event": "Wedding",
+                "emotion": "Happy",
+                "important_objects": [
+                    "Bride",
+                    "Groom"
+                ],
+                "selected": true
+            }
+        },
+        {
+            "image": "DSC_4998.jpg",
+            "analysis": {
+                "people": "Unknown",
+                "event": "Wedding",
+                "emotion": "Happy",
+                "important_objects": [
+                    "Bride",
+                    "Groom"
+                ],
+                "selected": true
+            }
+        },
+        {
+            "image": "DSC_5000.jpg",
+            "analysis": {
+                "people": "Unknown",
+                "event": "Wedding",
+                "emotion": "Happy",
+                "important_objects": [
+                    "Bride",
+                    "Groom"
+                ],
+                "selected": true
+            }
+        },
+        {
+            "image": "DSC_6588.jpg",
+            "analysis": {
+                "people": "Unknown",
+                "event": "Wedding",
+                "emotion": "Happy",
+                "important_objects": [
+                    "Bride",
+                    "Groom"
+                ],
+                "selected": true
+            }
+        },
+        {
+            "image": "DSC_6596.jpg",
+            "analysis": {
+                "people": "Unknown",
+                "event": "Wedding",
+                "emotion": "Happy",
+                "important_objects": [
+                    "Bride",
+                    "Groom"
+                ],
+                "selected": true
+            }
+        },
+        {
+            "image": "DSC_6605.jpg",
+            "analysis": {
+                "people": "Unknown",
+                "event": "Wedding",
+                "emotion": "Happy",
+                "important_objects": [
+                    "Bride",
+                    "Groom"
+                ],
+                "selected": true
+            }
+        },
+        {
+            "image": "DSC_6607.jpg",
+            "analysis": {
+                "people": "Unknown",
+                "event": "Wedding",
+                "emotion": "Happy",
+                "important_objects": [
+                    "Bride",
+                    "Groom"
+                ],
+                "selected": true
+            }
+        },
+        {
+            "image": "DSC_6616.jpg",
+            "analysis": {
+                "people": "Unknown",
+                "event": "Wedding",
+                "emotion": "Happy",
+                "important_objects": [
+                    "Bride",
+                    "Groom"
+                ],
+                "selected": true
+            }
+        },
+        {
+            "image": "DSC_6617.jpg",
+            "analysis": {
+                "people": "Unknown",
+                "event": "Wedding",
+                "emotion": "Happy",
+                "important_objects": [
+                    "Bride",
+                    "Groom"
+                ],
+                "selected": true
+            }
+        },
+        {
+            "image": "DSC_6629.jpg",
+            "analysis": {
+                "people": "Unknown",
+                "event": "Wedding",
+                "emotion": "Happy",
+                "important_objects": [
+                    "Bride",
+                    "Groom"
+                ],
+                "selected": true
+            }
+        },
+        {
+            "image": "DSC_6635.jpg",
+            "analysis": {
+                "people": "Unknown",
+                "event": "Wedding",
+                "emotion": "Happy",
+                "important_objects": [
+                    "Bride",
+                    "Groom"
+                ],
+                "selected": true
+            }
+        },
+        {
+            "image": "DSC_6701.jpg",
+            "analysis": {
+                "people": "Unknown",
+                "event": "Wedding",
+                "emotion": "Happy",
+                "important_objects": [
+                    "Bride",
+                    "Groom"
+                ],
+                "selected": true
+            }
+        },
+        {
+            "image": "DSC_6805.jpg",
+            "analysis": {
+                "people": "Unknown",
+                "event": "Wedding",
+                "emotion": "Happy",
+                "important_objects": [
+                    "Bride",
+                    "Groom"
+                ],
+                "selected": true
+            }
+        },
+        {
+            "image": "DSC_7254.jpg",
+            "analysis": {
+                "people": "Unknown",
+                "event": "Wedding",
+                "emotion": "Happy",
+                "important_objects": [
+                    "Bride",
+                    "Groom"
+                ],
+                "selected": true
+            }
+        },
+        {
+            "image": "DSC_7721.jpg",
+            "analysis": {
+                "people": "Unknown",
+                "event": "Wedding",
+                "emotion": "Happy",
+                "important_objects": [
+                    "Bride",
+                    "Groom"
+                ],
+                "selected": true
+            }
+        },
+        {
+            "image": "DSC_7727.jpg",
+            "analysis": {
+                "people": "Unknown",
+                "event": "Wedding",
+                "emotion": "Happy",
+                "important_objects": [
+                    "Bride",
+                    "Groom"
+                ],
+                "selected": true
+            }
+        },
+        {
+            "image": "_ASL9923.jpg",
+            "analysis": {
+                "people": "Unknown",
+                "event": "Wedding",
+                "emotion": "Happy",
+                "important_objects": [
+                    "Bride",
+                    "Groom"
+                ],
+                "selected": true
+            }
+        },
+        {
+            "image": "_ASL9969.jpg",
+            "analysis": {
+                "people": "Unknown",
+                "event": "Wedding",
+                "emotion": "Happy",
+                "important_objects": [
+                    "Bride",
+                    "Groom"
+                ],
+                "selected": true
+            }
+        },
+        {
+            "image": "_ASL9971.jpg",
+            "analysis": {
+                "people": "Unknown",
+                "event": "Wedding",
+                "emotion": "Happy",
+                "important_objects": [
+                    "Bride",
+                    "Groom"
+                ],
+                "selected": true
+            }
+        },
+        {
+            "image": "_ASL9976.jpg",
+            "analysis": {
+                "people": "Unknown",
+                "event": "Wedding",
+                "emotion": "Happy",
+                "important_objects": [
+                    "Bride",
+                    "Groom"
+                ],
+                "selected": true
+            }
+        },
+        {
+            "image": "_ASL9984.jpg",
+            "analysis": {
+                "people": "Unknown",
+                "event": "Wedding",
+                "emotion": "Happy",
+                "important_objects": [
+                    "Bride",
+                    "Groom"
+                ],
+                "selected": true
+            }
+        },
+        {
+            "image": "_ASL9995.jpg",
+            "analysis": {
+                "people": "Unknown",
+                "event": "Wedding",
+                "emotion": "Happy",
+                "important_objects": [
+                    "Bride",
+                    "Groom"
+                ],
+                "selected": true
+            }
+        },
+        {
+            "image": "pexels-centre-for-ageing-better-7858233.jpg",
+            "analysis": {
+                "people": "Unknown",
+                "event": "Wedding",
+                "emotion": "Happy",
+                "important_objects": [
+                    "Bride",
+                    "Groom"
+                ],
+                "selected": true
+            }
+        },
+        {
+            "image": "pexels-jopwell-1325656.jpg",
+            "analysis": {
+                "people": "Unknown",
+                "event": "Wedding",
+                "emotion": "Happy",
+                "important_objects": [
+                    "Bride",
+                    "Groom"
+                ],
+                "selected": true
+            }
+        },
+        {
+            "image": "pexels-jopwell-1325682.jpg",
+            "analysis": {
+                "people": "Unknown",
+                "event": "Wedding",
+                "emotion": "Happy",
+                "important_objects": [
+                    "Bride",
+                    "Groom"
+                ],
+                "selected": true
+            }
+        }
+    ],
+    "storyboard": {
+        "selected_images": [
+            "AHD_6008.jpg",
+            "AHD_6020.jpg",
+            "AHD_6024.jpg",
+            "AHD_6052.jpg",
+            "AHD_6065.jpg",
+            "AHD_6076.jpg",
+            "AHD_6106.jpg",
+            "AHD_6142.jpg",
+            "AHD_6148.jpg",
+            "AHD_6157.jpg",
+            "AHD_6160.jpg",
+            "AHD_6163.jpg"
+        ],
+        "storyboard": [
+            {
+                "scene_number": 1,
+                "image": "AHD_6008.jpg",
+                "caption": "A single glance, a world transformed.",
+                "transition_in": "fade",
+                "transition_out": "fade",
+                "duration": 4
+            },
+            {
+                "scene_number": 2,
+                "image": "AHD_6065.jpg",
+                "caption": "Two hearts, perfectly aligned, forever entwined.",
+                "transition_in": "fade",
+                "transition_out": "fade",
+                "duration": 4
+            },
+            {
+                "scene_number": 3,
+                "image": "AHD_6142.jpg",
+                "caption": "In every look, a silent promise made.",
+                "transition_in": "fade",
+                "transition_out": "fade",
+                "duration": 4
+            },
+            {
+                "scene_number": 4,
+                "image": "AHD_6148.jpg",
+                "caption": "A love story whispered in their eyes.",
+                "transition_in": "fade",
+                "transition_out": "fade",
+                "duration": 4
+            },
+            {
+                "scene_number": 5,
+                "image": "AHD_6076.jpg",
+                "caption": "The pure joy of a shared dream realized.",
+                "transition_in": "fade",
+                "transition_out": "fade",
+                "duration": 4
+            },
+            {
+                "scene_number": 6,
+                "image": "AHD_6020.jpg",
+                "caption": "Bound by laughter, sealed with a smile.",
+                "transition_in": "fade",
+                "transition_out": "fade",
+                "duration": 4
+            },
+            {
+                "scene_number": 7,
+                "image": "AHD_6024.jpg",
+                "caption": "Radiant happiness, a moment held close.",
+                "transition_in": "fade",
+                "transition_out": "fade",
+                "duration": 4
+            },
+            {
+                "scene_number": 8,
+                "image": "AHD_6052.jpg",
+                "caption": "The melody of their shared delight.",
+                "transition_in": "fade",
+                "transition_out": "fade",
+                "duration": 4
+            },
+            {
+                "scene_number": 9,
+                "image": "AHD_6157.jpg",
+                "caption": "Wrapped in an embrace, lost in bliss.",
+                "transition_in": "fade",
+                "transition_out": "fade",
+                "duration": 4
+            },
+            {
+                "scene_number": 10,
+                "image": "AHD_6106.jpg",
+                "caption": "Every day, a new reason to smile together.",
+                "transition_in": "fade",
+                "transition_out": "fade",
+                "duration": 4
+            },
+            {
+                "scene_number": 11,
+                "image": "AHD_6163.jpg",
+                "caption": "This is forever, etched in their hearts.",
+                "transition_in": "fade",
+                "transition_out": "fade",
+                "duration": 4
+            },
+            {
+                "scene_number": 12,
+                "image": "AHD_6160.jpg",
+                "caption": "Hand in hand, towards an endless horizon.",
+                "transition_in": "fade",
+                "transition_out": "fade",
+                "duration": 4
+            }
+        ]
+    },
+    "remotion_script": "```typescript\nimport {\n  Composition,\n  Sequence,\n  AbsoluteFill,\n  Img,\n  staticFile,\n  useVideoConfig,\n  useCurrentFrame,\n  interpolate,\n} from 'remotion';\nimport React from 'react';\n\n// --- Constants ---\nconst FPS = 30; // Frames per second\nconst SCENE_DURATION_SECONDS = 4; // Duration of each scene in seconds\nconst SCENE_DURATION_FRAMES = SCENE_DURATION_SECONDS * FPS; // Duration of each scene in frames\nconst FADE_DURATION_SECONDS = 0.5; // Duration of fade-in/fade-out in seconds\nconst FADE_DURATION_FRAMES = FADE_DURATION_SECONDS * FPS; // Duration of fade-in/fade-out in frames\n\n// --- Storyboard Data ---\nconst STORYBOARD_DATA = [\n  {'scene_number': 1, 'image': 'AHD_6008.jpg', 'caption': 'A single glance, a world transformed.', 'transition_in': 'fade', 'transition_out': 'fade', 'duration': 4},\n  {'scene_number': 2, 'image': 'AHD_6065.jpg', 'caption': 'Two hearts, perfectly aligned, forever entwined.', 'transition_in': 'fade', 'transition_out': 'fade', 'duration': 4},\n  {'scene_number': 3, 'image': 'AHD_6142.jpg', 'caption': 'In every look, a silent promise made.', 'transition_in': 'fade', 'transition_out': 'fade', 'duration': 4},\n  {'scene_number': 4, 'image': 'AHD_6148.jpg', 'caption': 'A love story whispered in their eyes.', 'transition_in': 'fade', 'transition_out': 'fade', 'duration': 4},\n  {'scene_number': 5, 'image': 'AHD_6076.jpg', 'caption': 'The pure joy of a shared dream realized.', 'transition_in': 'fade', 'transition_out': 'fade', 'duration': 4},\n  {'scene_number': 6, 'image': 'AHD_6020.jpg', 'caption': 'Bound by laughter, sealed with a smile.', 'transition_in': 'fade', 'transition_out': 'fade', 'duration': 4},\n  {'scene_number': 7, 'image': 'AHD_6024.jpg', 'caption': 'Radiant happiness, a moment held close.', 'transition_in': 'fade', 'transition_out': 'fade', 'duration': 4},\n  {'scene_number': 8, 'image': 'AHD_6052.jpg', 'caption': 'The melody of their shared delight.', 'transition_in': 'fade', 'transition_out': 'fade', 'duration': 4},\n  {'scene_number': 9, 'image': 'AHD_6157.jpg', 'caption': 'Wrapped in an embrace, lost in bliss.', 'transition_in': 'fade', 'transition_out': 'fade', 'duration': 4},\n  {'scene_number': 10, 'image': 'AHD_6106.jpg', 'caption': 'Every day, a new reason to smile together.', 'transition_in': 'fade', 'transition_out': 'fade', 'duration': 4},\n  {'scene_number': 11, 'image': 'AHD_6163.jpg', 'caption': 'This is forever, etched in their hearts.', 'transition_in': 'fade', 'transition_out': 'fade', 'duration': 4},\n  {'scene_number': 12, 'image': 'AHD_6160.jpg', 'caption': 'Hand in hand, towards an endless horizon.', 'transition_in': 'fade', 'transition_out': 'fade', 'duration': 4}\n];\n\n// --- Scene Component ---\ninterface SceneProps {\n  imageSrc: string;\n  caption: string;\n  durationInFrames: number;\n}\n\nconst Scene: React.FC<SceneProps> = ({\n  imageSrc,\n  caption,\n  durationInFrames,\n}) => {\n  const frame = useCurrentFrame(); // Frame relative to the start of this Sequence\n  const { width, height } = useVideoConfig();\n\n  // Opacity for the entire scene (image and potential background color)\n  const sceneOpacity = interpolate(\n    frame,\n    [0, FADE_DURATION_FRAMES, durationInFrames - FADE_DURATION_FRAMES, durationInFrames],\n    [0, 1, 1, 0],\n    { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' }\n  );\n\n  // Opacity for the text, appearing slightly after image fades in and fading out slightly before image\n  const textOpacity = interpolate(\n    frame,\n    [FADE_DURATION_FRAMES / 2, FADE_DURATION_FRAMES, durationInFrames - FADE_DURATION_FRAMES, durationInFrames - FADE_DURATION_FRAMES / 2],\n    [0, 1, 1, 0],\n    { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' }\n  );\n\n  return (\n    <AbsoluteFill style={{ opacity: sceneOpacity }}>\n      <Img\n        src={staticFile(imageSrc)}\n        style={{\n          width: '100%',\n          height: '100%',\n          objectFit: 'cover', // Ensures the image covers the entire screen\n        }}\n      />\n      <AbsoluteFill\n        style={{\n          // Gradient overlay for better text readability\n          background: 'linear-gradient(to top, rgba(0,0,0,0.7) 0%, rgba(0,0,0,0) 100%)',\n          justifyContent: 'flex-end',\n          padding: '5%',\n          opacity: textOpacity,\n        }}\n      >\n        <h1\n          style={{\n            fontFamily: 'sans-serif',\n            fontSize: '3em',\n            color: 'white',\n            textAlign: 'center',\n            marginBottom: '20px',\n            textShadow: '2px 2px 4px rgba(0,0,0,0.8)', // Shadow for text contrast\n            lineHeight: 1.2,\n          }}\n        >\n          {caption}\n        </h1>\n      </AbsoluteFill>\n    </AbsoluteFill>\n  );\n};\n\n// --- Main Video Composition Component ---\ninterface VideoCompositionProps {\n  storyboard: typeof STORYBOARD_DATA;\n}\n\nconst VideoComposition: React.FC<VideoCompositionProps> = ({ storyboard }) => {\n  return (\n    <AbsoluteFill>\n      {storyboard.map((scene, index) => {\n        const fromFrame = index * SCENE_DURATION_FRAMES;\n        const durationFrames = scene.duration * FPS;\n\n        return (\n          <Sequence\n            key={`scene-${scene.scene_number}`}\n            from={fromFrame}\n            duration={durationFrames}\n          >\n            <Scene\n              imageSrc={scene.image}\n              caption={scene.caption}\n              durationInFrames={durationFrames}\n            />\n          </Sequence>\n        );\n      })}\n    </AbsoluteFill>\n  );\n};\n\n// --- Remotion Entry Point ---\nexport const RemotionVideo: React.FC = () => {\n  const totalDurationFrames = STORYBOARD_DATA.length * SCENE_DURATION_FRAMES;\n\n  return (\n    <>\n      <Composition\n        id=\"MyVideo\"\n        component={VideoComposition}\n        durationInFrames={totalDurationFrames}\n        fps={FPS}\n        width={1920} // Standard HD width\n        height={1080} // Standard HD height\n        defaultProps={{\n          storyboard: STORYBOARD_DATA,\n        }}\n      />\n      {/* You can add more compositions here if needed */}\n    </>\n  );\n};\n```",
+    "compile_success": true,
+    "compile_error": "",
+    "retry_count": 0,
+    "output_video": "output/final_video.mp4"
+}
